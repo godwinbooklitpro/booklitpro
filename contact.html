@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | BookLitPro</title>
+<meta name="description" content="Book a free consultation with Godwin Feranmi at BookLitPro. Tell me about your book and I will reply by email.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body data-page="contact">
+
+<div id="topbar"></div>
+<div id="header"></div>
+
+<main>
+
+<section class="phero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / Contact</div>
+    <h1>Let us talk about your book</h1>
+    <p>Tell me a little about it. I read every message myself.</p>
+  </div>
+</section>
+
+<section style="padding:70px 0">
+  <div class="wrap">
+    <div class="cgrid">
+
+      <aside class="cinfo">
+        <h3>Location</h3>
+        <p>Texas, United States of America</p>
+
+        <h3>Consultation hours</h3>
+        <p>Monday to Friday, 9:00 AM to 5:00 PM CT</p>
+
+        <h3>Texas time now</h3>
+        <p><i class="ctclock"></i> <i class="ctstate"></i></p>
+
+        <h3>Email</h3>
+        <p><a href="mailto:godwinf.booklitpro@gmail.com">godwinf.booklitpro@gmail.com</a></p>
+
+        <h3>Facebook</h3>
+        <p><a href="https://www.facebook.com/profile.php?id=61595903574852" target="_blank" rel="noopener">Follow BookLitPro on Facebook</a></p>
+
+        <div class="next">
+          <h3>What happens next</h3>
+          <ol>
+            <li>You send your message</li>
+            <li>I reply by email, usually within one business day</li>
+            <li>We book your free consultation</li>
+          </ol>
+        </div>
+      </aside>
+
+      <div class="fcard">
+        <form id="cform" action="https://formspree.io/f/mjyroejl" method="POST">
+
+          <input type="hidden" name="_subject" value="New consultation request from the BookLitPro website">
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+
+          <div class="row2">
+            <div class="fld">
+              <label for="f-name">Your name *</label>
+              <input type="text" id="f-name" name="name" required data-fs-field>
+              <div data-fs-error="name"></div>
+            </div>
+            <div class="fld">
+              <label for="f-email">Your email *</label>
+              <input type="email" id="f-email" name="email" required data-fs-field>
+              <div data-fs-error="email"></div>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="fld">
+              <label for="f-title">Book title</label>
+              <input type="text" id="f-title" name="book_title" data-fs-field>
+            </div>
+            <div class="fld">
+              <label for="f-genre">Genre</label>
+              <select id="f-genre" name="genre" data-fs-field></select>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="fld">
+              <label for="f-stage">Where is your book now?</label>
+              <select id="f-stage" name="book_stage" data-fs-field>
+                <option>Still writing it</option>
+                <option>Finished, not yet published</option>
+                <option>Already published</option>
+              </select>
+            </div>
+            <div class="fld">
+              <label for="f-date">Release date, if you have one</label>
+              <input type="date" id="f-date" name="release_date" data-fs-field>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="fld">
+              <label for="f-sv">Service you are interested in</label>
+              <select id="f-sv" name="service" data-fs-field></select>
+            </div>
+            <div class="fld">
+              <label for="f-time">Best time to talk</label>
+              <select id="f-time" name="best_time" data-fs-field>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Any time</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="fld">
+            <label for="f-link">Link to your book, if it is published</label>
+            <input type="url" id="f-link" name="book_link" placeholder="https://" data-fs-field>
+            <div data-fs-error="book_link"></div>
+          </div>
+
+          <div class="fld">
+            <label for="f-msg">Your message *</label>
+            <textarea id="f-msg" name="message" rows="6" required data-fs-field></textarea>
+            <div data-fs-error="message"></div>
+          </div>
+
+          <div data-fs-error></div>
+
+          <button class="btn" type="submit" data-fs-submit-btn>Send My Message</button>
+
+          <div data-fs-success>Thank you. Your message has reached me. I will reply by email soon.</div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="main.js"></script>
+<script>
+window.formspree=window.formspree||function(){(formspree.q=formspree.q||[]).push(arguments)};
+formspree("initForm",{formElement:"#cform",formId:"mjyroejl"});
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+</body>
+</html>

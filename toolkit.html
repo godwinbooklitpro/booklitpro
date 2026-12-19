@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Toolkit | BookLitPro</title>
+<meta name="description" content="Free launch planner, checklist and templates for authors.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body data-page="toolkit">
+<div id="topbar"></div>
+<div id="header"></div>
+<main>
+
+<section class="phero"><div class="wrap">
+ <div class="crumb"><a href="index.html">Home</a> / Free Toolkit</div>
+ <h1>Free tools for authors</h1>
+ <p>Use these on your own, whether or not we ever work together.</p>
+</div></section>
+
+<section>
+ <div class="wrap">
+  <div class="tools">
+
+   <div class="tool rv">
+    <h3>📅 Launch date planner</h3>
+    <p>Pick your release date and see a simple plan, working backwards and forwards.</p>
+    <input type="date" id="relDate" aria-label="Release date">
+    <ul class="plan" id="planOut"></ul>
+   </div>
+
+   <div class="tool rv">
+    <h3>✅ Launch checklist</h3>
+    <p>Tick items off as you go. Your progress is saved on this device.</p>
+    <div id="chk"></div>
+    <p class="prog" id="chkProg"></p>
+   </div>
+
+   <div class="tool rv">
+    <h3>✉️ Early reader invitation</h3>
+    <p>A friendly email you can send to people who might read your book before it is released. Change the greeting to their name.</p>
+    <div class="tpl" id="tpl1">Subject: Would you read my new book early?
+
+Hello,
+
+I have just finished my new book and I would be so grateful if you would read it before it comes out.
+
+There is no pressure at all. If you enjoy it, an honest review on release day would mean the world to me. If it is not for you, I completely understand.
+
+If you are happy to help, just reply to this email and I will send you your copy.
+
+Thank you for being part of this.
+
+Warmly,
+Your name</div>
+    <button class="btn btn-sm" data-copy="#tpl1">Copy Email</button>
+   </div>
+
+   <div class="tool rv">
+    <h3>✍️ Blurb formula</h3>
+    <p>Four lines that turn a rough description into one readers want to click.</p>
+    <div class="tpl" id="tpl2">Line 1, the hook: One sentence that shows your main character and the world they live in.
+
+Line 2, the trouble: What goes wrong, and what is at stake.
+
+Line 3, the choice: What your character must decide or do.
+
+Line 4, the promise: Tell the reader what kind of experience they will get.
+
+Keep it under 150 words and finish on a question or a strong line.</div>
+    <button class="btn btn-sm" data-copy="#tpl2">Copy Formula</button>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+</main>
+<div data-cta></div>
+<div id="footer"></div>
+<script src="main.js"></script>
+</body>
+</html>
